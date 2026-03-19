@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            padding: 50px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: #26A69A;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .input-group {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        input {
+            flex: 1;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .add-btn {
+            background: #66BB6A;
+            color: white;
+        }
+
+        .task-list {
+            padding: 20px;
+        }
+
+        .task {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .task.completed span {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        .actions button {
+            margin-left: 5px;
+        }
+
+        .edit {
+            background: #26A69A;
+            color: white;
+        }
+
+        .delete {
+            background: #EF5350;
+            color: white;
+        }
+
+        footer {
+            background: #f8f9fa;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .badge {
+            margin-top: 10px;
+            background: #66BB6A;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h2> Quản Lý Công Việc</h2>
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Nhập công việc mới...">
+            <button class="add-btn" id="addBtn">Thêm</button>
+        </div>
+    </header>
+
+    <div class="task-list" id="taskList"></div>
+
+    <footer>
+        <div id="counter">0 / 0 công việc hoàn thành</div>
+        <div class="badge" id="badge">Hoàn thành tất cả</div>
+    </footer>
+</div>
+
+<script src="todo-list.js"></script>
+</body>
+</html>
